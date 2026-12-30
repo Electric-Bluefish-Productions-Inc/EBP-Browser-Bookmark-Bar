@@ -54,6 +54,11 @@
         "label": "External File Share",
         "value": "https://bluefishclients.avalonbloom.com/",
         "iconUrl": "https://bookmarks.applebaum.treehouse/EBP-Browser-Bookmark-Bar/icons/fileshare@32x.png"
+      },
+      {
+        "label": "HyCanva",
+        "value": "https://hycanvas.applebaum.treehouse/",
+        "iconUrl": "https://bookmarks.applebaum.treehouse/EBP-Browser-Bookmark-Bar/icons/fileshare@32x.png"
       }
     ]
   },

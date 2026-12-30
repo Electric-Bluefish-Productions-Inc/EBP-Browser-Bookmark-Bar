@@ -1,0 +1,15 @@
+FROM node:22-bookworm
+
+RUN apt-get update && apt-get install -y \
+git \
+curl \
+python3 \
+jq \
+ripgrep \
+&& rm -rf /var/lib/apt/lists/*
+
+RUN npm install -g @anthropic-ai/claude-code
+
+WORKDIR /workspace
+
+CMD ["sleep", "infinity"]
